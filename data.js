@@ -1,4 +1,15 @@
 export const movies = [
+   {
+    id: 1079091,
+    title: "It Ends with Us",
+    release_date: "2024-08-07",
+    backdrop_path:
+      "https://image.tmdb.org/t/p/original/8yPSYhooj8nyBbmV3GVdLDwuE7e.jpg",
+    poster_path:
+      "https://image.tmdb.org/t/p/original/AjV6jFJ2YFIluYo4GQf13AA1tqu.jpg",
+    category: "Drama",
+  },
+  
   {
     id: 533535,
     title: "Deadpool & Wolverine",
@@ -79,16 +90,7 @@ export const movies = [
       "https://image.tmdb.org/t/p/original/30YnfZdMNIV7noWLdvmcJS0cbnQ.jpg",
     category: "Animation",
   },
-  {
-    id: 1079091,
-    title: "It Ends with Us",
-    release_date: "2024-08-07",
-    backdrop_path:
-      "https://image.tmdb.org/t/p/original/8yPSYhooj8nyBbmV3GVdLDwuE7e.jpg",
-    poster_path:
-      "https://image.tmdb.org/t/p/original/AjV6jFJ2YFIluYo4GQf13AA1tqu.jpg",
-    category: "Drama",
-  },
+
   {
     id: 945961,
     title: "Alien: Romulus",
